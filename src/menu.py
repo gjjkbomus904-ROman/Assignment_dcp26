@@ -52,14 +52,14 @@ def show_charts(conn):
     if choice.isdigit() and 1 <= int(choice) <= len(charts.CHARTS):
         name, function = charts.CHARTS[int(choice) - 1]
         function(df)
-        print("Chart saved in the charts folder.")
+        print("Chart saved.")
     else:
         print("Please type a number from the list.")
 
 
 def add_row(conn):
     #Ask for a new entry and save it
-    print("Add an entry. Write only what really happened.")
+    print("Add an entry.")
     day = input("Date (Enter = today): ").strip()
     if day == "":
         day = str(date.today())
@@ -72,7 +72,7 @@ def add_row(conn):
     if problem:
         print("Not saved:", problem)
     else:
-        print("Saved to the CSV file and the database. Commit the CSV to GitHub today.")
+        print("Saved to the CSV file.")
 
 
 conn = db.connect()

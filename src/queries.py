@@ -1,6 +1,5 @@
 import db
 
-#title and the SQL text
 QUERIES = [
     ("Total hours per category", """
         Select category, Count(*), Sum(duration_hours)
