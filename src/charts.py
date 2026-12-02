@@ -12,7 +12,7 @@ def save_and_show(file_name):
 
 
 def chart_categories(df):
-    hours = df.groupby("category")["duration_hours"].sum().sort_values(ascending=False)
+    hours = df.groupby("category")["duration_hours"].sum().sort_values(ascending=False) #from biggest to smallest
     hours.plot(kind="bar", rot=0)
     plt.title("Recorded hours per category")
     plt.ylabel("Hours")
